@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application & Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="dashboard-header">
+            <h1>Application & Task Tracker</h1>
+            <p class="subtitle">Full-Stack Flask + SQLite REST Architecture</p>
+        </header>
+
+        <!-- New Task Form -->
+        <section class="card form-card">
+            <form id="task-form">
+                <div class="input-row">
+                    <input 
+                        type="text" 
+                        id="task-title" 
+                        placeholder="e.g., Loughborough SWE Placement Application" 
+                        required
+                    >
+                    <select id="task-category">
+                        <option value="Placement">Placement</option>
+                        <option value="University">University</option>
+                        <option value="Project">Project</option>
+                        <option value="General">General</option>
+                    </select>
+                    <button type="submit" id="add-btn">Add Task</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Task List Feed -->
+        <section class="card list-card">
+            <div class="list-header">
+                <h2>Active Tasks</h2>
+                <span id="task-count">0 items</span>
+            </div>
+            <ul id="task-list" class="task-list">
+                <!-- Dynamic Task Items Injected by JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
